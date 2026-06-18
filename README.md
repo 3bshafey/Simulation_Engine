@@ -95,7 +95,7 @@ The frontend React app is the primary interface for managing simulations without
 - **Profit vs. Q Curve:** Shows the "Sweet Spot". It plots theoretical profit across different Order Quantities to find the peak (optimal Q).
 - **Sensitivity Heatmap:** A 2D grid exploring combinations of `R` and `Q`. Find the brightest "coral" cell for the optimal mix.
 
-### 3. Mayer's Executive Insights Engine
+### 3.Executive Insights Engine
 Instead of just raw data, the backend AI heuristic engine analyzes simulation results to generate plain-English advice:
 - **Safety Stock Alerts:** Warns if service levels drop below 90% and suggests raising `R`.
 - **Waste vs. Shortage Tradeoffs:** Identifies if you are losing more money to expiry waste (suggests lower `Q`) or stockouts (suggests higher `Q`).
@@ -123,4 +123,4 @@ npm run dev
 *The Dashboard will be accessible at `http://localhost:5173`.*
 
 ---
-*Created by Mayer Romany. For internal enterprise use.*
+*Created by Mostafa Ayman, Mayer Romany, Basmala Abo Elhamed, Menna Mohamed. For internal enterprise use.*
